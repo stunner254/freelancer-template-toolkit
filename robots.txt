@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://stunner254.github.io/freelancer-template-toolkit/sitemap.xml

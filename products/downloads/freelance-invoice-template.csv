@@ -1,0 +1,2 @@
+Invoice number,Invoice date,Due date,Your business,Your email,Client,Client email,Description,Quantity,Rate USD,Line total USD,Payment instructions
+INV-001,2026-01-01,2026-01-15,Your Studio,hello@example.com,Client Name,client@example.com,Design services,1,750,750,Add your preferred payment details here

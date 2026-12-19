@@ -1,0 +1,9 @@
+Planning input,Value,Notes
+Desired annual owner pay,72000,Before personal tax
+Annual business costs,12000,Software insurance equipment accounting etc
+Reserve percentage,0.25,Enter a decimal such as 0.25 for 25 percent
+Working weeks per year,46,Allow time off and holidays
+Billable hours per week,25,Allow for admin sales and learning
+Estimated annual revenue needed,=(B2+B3)/(1-B4),Pay plus costs grossed up for reserve
+Estimated annual billable hours,=B5*B6,Weeks times billable hours
+Suggested hourly floor,=B7/B8,Revenue needed divided by billable hours

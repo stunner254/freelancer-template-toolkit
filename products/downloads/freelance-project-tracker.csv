@@ -1,0 +1,5 @@
+Project,Deliverable,Description,Owner,Start date,Due date,Status,Priority,Dependency,Client review date,Notes
+Sample project,Discovery notes,Research and kickoff summary,You,2026-07-01,2026-07-08,In progress,High,,,
+Sample project,First draft,Initial deliverable for review,You,2026-07-08,2026-07-15,Not started,High,Discovery notes,,
+Sample project,Client review,Collect consolidated feedback,Client,2026-07-15,2026-07-20,Waiting,Normal,First draft,2026-07-20,
+Sample project,Final handoff,Prepare approved final files,You,2026-07-21,2026-07-25,Not started,Normal,Client review,,
